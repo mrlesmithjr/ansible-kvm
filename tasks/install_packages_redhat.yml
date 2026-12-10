@@ -25,7 +25,9 @@
     (ansible_distribution == "CentOS" and
     ansible_distribution_major_version == '8') or
     (ansible_distribution == "RedHat" and
-    ansible_distribution_major_version == '8')
+    ansible_distribution_major_version == '8') or
+    (ansible_distribution in ["AlmaLinux", "Rocky"] and
+    ansible_distribution_major_version in ['8', '9'])
 
 - name: redhat | Creating libvirt Group
   ansible.builtin.group:
