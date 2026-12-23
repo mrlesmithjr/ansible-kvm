@@ -32,7 +32,7 @@ kvm_config_users: false
 
 # Defines if kvm virtual networks should be configured
 # if set to true ensure that your underlying bridges have been created
-# using mrlesmithjr.config-interfaces role from Ansible Galaxy.
+# first (for example with netplan or NetworkManager).
 kvm_config_virtual_networks: false
 
 # Defines if kvm storage pools should be configured

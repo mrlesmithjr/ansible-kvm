@@ -194,7 +194,7 @@ See [defaults/main.yml](defaults/main.yml) for all available variables.
 
 ## Dependencies
 
-None (optional: `mrlesmithjr.config-interfaces` for bridge setup)
+None. If you use bridged virtual networks, create the bridges first (for example with netplan or NetworkManager).
 
 ## License
 
